@@ -1,0 +1,92 @@
+* {
+    margin: 2px;
+}
+
+header{
+    margin: 0px;
+}
+
+header p{
+    font-size: 50px;
+    text-align: center;
+    text-decoration-color: yellow;
+}
+
+nav {
+    position: relative;
+    box-shadow: 5px 5px 5px;
+    margin-top: 0px;
+
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+}
+
+nav li {
+    padding-right: 36px;
+    color: black;
+    display: inline-block;
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+nav li a {
+    display: block;
+    color: white;
+    text-decoration-color: black;
+    text-align: center;
+    text-decoration: none;
+    justify-content: space-between;
+}
+
+header img {
+    width: 120px;
+    height: auto;
+    position: absolute;
+    z-index: 99;
+}
+
+p {
+    padding: 8px;
+    font-size: larger;
+}
+
+article p{
+    padding: 15px;
+}
+
+footer {
+    text-align: center;
+    padding-top: 10px;
+}
+
+.mainimg {
+    width: 200px;
+    height: 210px;
+    border: 2px solid blue;
+    background-image: url(jerry.png);
+    background-size: cover;
+    position: absolute;
+    margin-top: 36px;
+    margin-left: 42px;
+}
+
+.imgcaption {
+    width: 202px;
+    height: 94px;
+    border: 2px solid green;
+    position: absolute;
+}
+
+.imgcaption {
+    text-align: center;
+}
+
+.imgcaption p{
+    padding: 5px;
+}
